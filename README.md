@@ -1,2 +1,2 @@
 # andyaramchung.github.io
-Personal website, 2026.
+Personal website.
