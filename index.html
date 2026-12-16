@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andrew Chung</title>
+</head>
+
+<body>
+
+<h1>Andrew Chung</h1>
+
+<p>
+    Undergraduate Student<br>
+    Department of Computer Science<br>
+    Columbia University
+</p>
+
+<hr>
+
+<h2>About</h2>
+
+<p>
+    I am an undergraduate student at Columbia University
+    pursuing a Bachelor of Arts in Computer Science.
+</p>
+
+<p>
+    My academic and professional interests lie at the
+    intersection of computer science, technology, and law.
+    I am particularly interested in artificial intelligence,
+    computer systems, intellectual property, and technology
+    policy.
+
+    I formerly interned at IBM in Poughkeepsie on their Storage
+    Scale Systems Core Development team, where I worked on 
+    kernel level debugging, design, and development.
+
+    I am also taking classes in Chemistry to abide by the USPTO
+    guidelines for the patent bar examinaiton, and pursing
+    admission to law school to continue my studies.
+    
+    I am an avid supporter of free and open source software.
+    Technology should be made accessible to everyone in our
+    modern day, and chasing simplicity and utility is the aim
+    of my projects and work.
+</p>
+
+<h2>Interests</h2>
+
+<ul>
+    <li>Artificial Intelligence and Machine Learning</li>
+    <li>Computer Systems and Infrastructure</li>
+    <li>Intellectual Property and Patent Law</li>
+    <li>Technology Policy and Governance</li>
+    <li>Open source software</li>
+</ul>
+
+<h2>Projects and Research</h2>
+
+<p>
+    I work on projects involving software development,
+    computer systems, and applied machine learning.
+</p>
+
+<p>
+    <a href="projects.html">Projects and Research</a>
+</p>
+
+<h2>Resume</h2>
+
+<p>
+    <a href="resume.pdf">Resume (pdf)</a>
+</p>
+
+<h2>Contact and Links</h2>
+
+<p>
+    GitHub:
+    <a href="https://github.com/andyaramchung">
+        github.com/andyaramchung
+    </a>
+</p>
+
+<p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/andrewachung">
+        LinkedIn Profile
+    </a>
+</p>
+
+<p>
+    Email:
+    <a href="mailto:andyaramchung@gmail.com">
+        andyaramchung@gmail.com
+    </a>
+</p>
+
+<hr>
+
+<p>
+    <small>Last updated: December 2026</small>
+</p>
+
+
+<p>
+    Current date and time:
+    <span id="datetime"></span>
+</p>
+
+<script>
+    function updateDateTime() {
+        const now = new Date();
+
+        document.getElementById("datetime").textContent =
+            now.toLocaleString("en-US", {
+                dateStyle: "long",
+                timeStyle: "medium",
+                timeZone: "America/New_York"
+            });
+    }
+
+    updateDateTime();
+    setInterval(updateDateTime, 1000);
+</script>
+
+</body>
+
+</html>
+
