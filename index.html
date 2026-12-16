@@ -36,7 +36,7 @@
 
 <p>
     I formerly interned at IBM in Poughkeepsie on their Storage
-    Scale Systems Core Development team, where I worked on 
+    Scale Systems Core Development team, where I worked on
     kernel level debugging, design, and development.
 </p>
 
@@ -46,7 +46,7 @@
     admission to law school to continue my studies.
 </p>
 
-<p>    
+<p>
     I am an avid supporter of free and open source software.
     Technology should be made accessible to everyone in our
     modern day, and chasing simplicity and utility is the aim
@@ -66,17 +66,20 @@
 <h2>Projects and Research</h2>
 
 <p>
-    I work on projects involving software development,
-    computer systems, and applied machine learning.
-    Since this website is stil being built, this will
-    be added in the future. Please check my resume below.
+    <a href="projects.html">Projects and Research</a>
 </p>
-
 
 <h2>Resume</h2>
 
 <p>
-    <a href="resume.pdf">Resume (pdf)</a>
+    <a href="resume.html">Resume (HTML)</a><br>
+    <a href="resume.pdf">Resume (PDF)</a>
+</p>
+
+<h2>Blog</h2>
+
+<p>
+    <a href="blog.html">Blog</a>
 </p>
 
 <h2>Contact and Links</h2>
@@ -107,28 +110,6 @@
 <p>
     <small>Last updated: December 2026</small>
 </p>
-
-
-<p>
-    Current date and time:
-    <span id="datetime"></span>
-</p>
-
-<script>
-    function updateDateTime() {
-        const now = new Date();
-
-        document.getElementById("datetime").textContent =
-            now.toLocaleString("en-US", {
-                dateStyle: "long",
-                timeStyle: "medium",
-                timeZone: "America/New_York"
-            });
-    }
-
-    updateDateTime();
-    setInterval(updateDateTime, 1000);
-</script>
 
 </body>
 
